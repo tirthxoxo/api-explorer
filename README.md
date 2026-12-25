@@ -1,5 +1,39 @@
-# API Explorer
-Tier 2 API project: live Weather (Open-Meteo geocoding + forecast, no key) and GitHub Profile Finder (api.github.com) with charts, search history, loading/error states.
-Minimalism Swiss editorial style.
-**Live:** https://tirthxoxo.github.io/api/
-By Darji Tirthkumar Ketankumar — SSIT B.E. Computer Engineering Sem 8
+# API Explorer — Live Data, Beautifully Explored
+
+## 🚀 Live Demo
+https://tirthxoxo.github.io/api/
+
+![API Explorer live](docs/screenshot.svg)
+
+**Live demo:** https://tirthxoxo.github.io/api/
+
+## About
+API Explorer is a minimal Swiss-editorial web app by Tirth Darji that explores real public APIs live in the browser — no keys, no signup. Search any city for weather, or any GitHub username for a full profile breakdown.
+
+## Features
+- Weather explorer (Open-Meteo): city search with live suggestions, current conditions, 24-hour temperature chart, 7-day forecast with range bars
+- GitHub profile finder: avatar, stats, top repositories by stars, language chart
+- Opens pre-loaded with Gandhinagar weather and @tirthxoxo GitHub profile
+- Loading, error and rate-limit states with clearly labelled offline sample fallback
+- Session search-history chips and visible GET endpoint lines for learning APIs
+- Fully responsive, fast, no backend
+
+## Stack
+HTML · CSS · JavaScript · Open-Meteo API · GitHub REST API
+
+## How to install / run
+### Use instantly (no install)
+Open https://tirthxoxo.github.io/api/ — works on phone and laptop.
+
+### Run locally
+```bash
+git clone https://github.com/tirthxoxo/api-explorer.git
+cd api-explorer
+python -m http.server 8000
+# open http://localhost:8000
+```
+No API keys or environment variables needed — both APIs are free and public.
+
+## Author
+Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo) · https://tirthxoxo.github.io
+© 2026 Darji Tirthkumar Ketankumar
