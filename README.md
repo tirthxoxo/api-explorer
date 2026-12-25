@@ -3,7 +3,7 @@
 ## 🚀 Live Demo
 https://tirthxoxo.github.io/api/
 
-![API Explorer live](docs/screenshot.svg)
+![API Explorer live](https://tirthxoxo.github.io/screenshots/api-explorer.svg)
 
 **Live demo:** https://tirthxoxo.github.io/api/
 
