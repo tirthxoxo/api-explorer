@@ -37,3 +37,14 @@ No API keys or environment variables needed — both APIs are free and public.
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo) · https://tirthxoxo.github.io
 © 2026 Darji Tirthkumar Ketankumar
+
+## Languages & architecture
+- **HTML/CSS/JavaScript** — Swiss minimal frontend (live)
+- **Python** — `backend/proxy.py` caching proxy for Open-Meteo + GitHub (TTL cache, rate-limit friendly)
+- **TypeScript** — `src/types.ts` typed API responses + proxy client with direct-API fallback
+
+### Run backend
+```bash
+python3 backend/proxy.py         # http://localhost:8001/health
+cd backend && python3 -m unittest test_proxy -v
+```
